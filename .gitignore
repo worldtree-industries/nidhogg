@@ -1,0 +1,5 @@
+# Build output from make build.
+/bin/
+# Logs mjolnir writes under the working directory, e.g. from make run-<name>,
+# or under a package's directory when its tests run.
+logs/
